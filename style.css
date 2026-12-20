@@ -30,3 +30,19 @@ nav a[aria-current]:hover, .button:hover {background:#fff1dc}
   letter-spacing:normal; text-wrap:balance; text-shadow:0 1px 5px #301e40;
 }
 .button {display:inline-block; padding:.9rem 1.5rem}
+
+@media (max-width:420px) {
+  nav a {padding:.65rem 2.5vw; font-size:13px}
+}
+.gallery {width:min(100%,64rem); min-width:0; transform:none}
+.gallery h1 {font-size:clamp(4rem,9vw,8rem); margin-bottom:.45em}
+.scenes {display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem}
+.scenes a {
+  background:#191631ed; border:1px solid #ffe3bb55; border-radius:1.2rem;
+  overflow:hidden; padding-bottom:1rem; font:italic 1.35rem Georgia,serif;
+}
+.scenes img {display:block; width:100%; margin-bottom:1rem}
+.scenes a:hover {border-color:#ffd49e; color:#ffd49e}
+@media (max-width:700px) {
+  .scenes {grid-template-columns:1fr; max-width:24rem; margin:auto}
+}
