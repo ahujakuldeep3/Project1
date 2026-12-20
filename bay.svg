@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250">
+<title>Moonlit Bay</title>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101a47"/><stop offset=".72" stop-color="#53c4c1"/></linearGradient>
+<path fill="url(#sky)" d="M0 0H360V250H0Z"/>
+<circle cx="0" cy="0" r="0.4" fill="white" opacity=".65"/>
+<circle cx="137" cy="23" r="0.75" fill="white" opacity=".65"/>
+<circle cx="274" cy="92" r="1.1" fill="white" opacity=".65"/>
+<circle cx="51" cy="98" r="0.4" fill="white" opacity=".65"/>
+<circle cx="188" cy="41" r="0.75" fill="white" opacity=".65"/>
+<circle cx="325" cy="30" r="1.1" fill="white" opacity=".65"/>
+<circle cx="102" cy="65" r="0.4" fill="white" opacity=".65"/>
+<circle cx="239" cy="37" r="0.75" fill="white" opacity=".65"/>
+<circle cx="16" cy="55" r="1.1" fill="white" opacity=".65"/>
+<circle cx="153" cy="10" r="0.4" fill="white" opacity=".65"/>
+<circle cx="290" cy="11" r="0.75" fill="white" opacity=".65"/>
+<circle cx="67" cy="58" r="1.1" fill="white" opacity=".65"/>
+<circle cx="204" cy="42" r="0.4" fill="white" opacity=".65"/>
+<circle cx="341" cy="72" r="0.75" fill="white" opacity=".65"/>
+<circle cx="118" cy="39" r="1.1" fill="white" opacity=".65"/>
+<circle cx="255" cy="52" r="0.4" fill="white" opacity=".65"/>
+<circle cx="32" cy="2" r="0.75" fill="white" opacity=".65"/>
+<circle cx="169" cy="107" r="1.1" fill="white" opacity=".65"/>
+<circle cx="306" cy="40" r="0.4" fill="white" opacity=".65"/>
+<circle cx="83" cy="19" r="0.75" fill="white" opacity=".65"/>
+<circle cx="220" cy="44" r="1.1" fill="white" opacity=".65"/>
+<circle cx="357" cy="6" r="0.4" fill="white" opacity=".65"/>
+<circle cx="134" cy="14" r="0.75" fill="white" opacity=".65"/>
+<circle cx="271" cy="68" r="1.1" fill="white" opacity=".65"/>
+<circle cx="48" cy="59" r="0.4" fill="white" opacity=".65"/>
+<circle cx="185" cy="96" r="0.75" fill="white" opacity=".65"/>
+<circle cx="322" cy="70" r="1.1" fill="white" opacity=".65"/>
+<circle cx="99" cy="90" r="0.4" fill="white" opacity=".65"/>
+<circle cx="236" cy="47" r="0.75" fill="white" opacity=".65"/>
+<circle cx="13" cy="50" r="1.1" fill="white" opacity=".65"/>
+<circle cx="150" cy="99" r="0.4" fill="white" opacity=".65"/>
+<circle cx="287" cy="85" r="0.75" fill="white" opacity=".65"/>
+<circle cx="64" cy="8" r="1.1" fill="white" opacity=".65"/>
+<circle cx="201" cy="86" r="0.4" fill="white" opacity=".65"/>
+<circle cx="338" cy="101" r="0.75" fill="white" opacity=".65"/>
+<circle cx="115" cy="53" r="1.1" fill="white" opacity=".65"/>
+<circle cx="238" cy="76" r="29" fill="#dbffee"/>
+<path fill="#307790" d="M0 147L360 147V250H0Z"/>
+<path fill="#204566" d="M0 94L95 132L124 161L0 175V250H0Z"/>
+<path fill="#10203e" d="M0 207Q260 241 360 122V250H0Z"/>
+<path stroke="#a6ede7" opacity=".7" d="M214 151h44m-35 5h21m-33 6h40m-27 7h14m-33 8h26"/>
+</svg>
